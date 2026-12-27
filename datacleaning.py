@@ -19,6 +19,7 @@ print("\n\n\n")
 # dataframe["City"] = dataframe["City"].str.lower();
 # print(dataframe)
 #change datatypes
+# dataframe["City"] = dataframe["City"].astype(bool);
 #remove duplicate entries
 dataframe = dataframe.drop_duplicates()
 print(dataframe)
